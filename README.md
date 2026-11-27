@@ -43,7 +43,7 @@ python tools/generate_demo.py
 
 ## 快速开始
 
-安装 [MoonBit 官方工具链](https://www.moonbitlang.com/download/)；本项目验证版本为 `moonc v0.10.20+65efd5b93`、`moon 0.1.20261104`。CLI 需要 Node.js 22+，辅助脚本需要 Python 3.10+。核心库无第三方运行时依赖。无需 Python 包安装。
+安装 [MoonBit 官方工具链](https://www.moonbitlang.com/download/)。按十一月验收要求使用 `moonc 1.0.0-rc1` 或更新版本，可通过 `moon version --all` 查看。已用 `moonc v1.0.0-rc1+3c0520448`、`moon 0.1.20261126` 验证 JS、Wasm 和 WasmGC 的构建、测试与示例。CLI 需要 Node.js 22+，辅助脚本需要 Python 3.10+。核心库无第三方运行时依赖。无需 Python 包安装。
 
 ```sh
 git clone https://github.com/0607272/MoonSTDF.git
